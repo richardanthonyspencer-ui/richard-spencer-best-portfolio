@@ -10,7 +10,7 @@ import { ArrowDown, ArrowUpRight } from "lucide-react";
 import { OWNER, IMAGES } from "../data/content";
 import { scrollToHash } from "./Reveal";
 
-const HERO_LINES = ["Practical AI.", "Clear thinking.", "People in control."];
+const HERO_LINES = ["AI that works.", "Governance that holds.", "People in control."];
 
 const MEDIA = [
   { src: IMAGES.wordmark, label: "01 — Brand mark", id: "project-media-tab-1" },
@@ -90,9 +90,9 @@ export default function Hero() {
             className="mt-7 max-w-xl text-base sm:text-lg leading-relaxed text-[#9fb0cd]"
             data-testid="hero-lead"
           >
-            My work and project interests span AI agents, prompt systems, data analysis and responsible
-            technology. I focus on practical problem-solving, clear communication and keeping
-            people in control of the systems they use.
+            I build AI agents, prompt systems and data analysis — with cybersecurity and
+            governance, risk &amp; compliance experience keeping all of it accountable. Five
+            working projects, no smoke: what you see here is what exists.
           </motion.p>
 
           <motion.div
