@@ -2,11 +2,11 @@ export const OWNER = "Richard Anthony Spencer Best";
 export const EMAIL = "richardanthonyspencer@gmail.com";
 
 export const ROLES = [
-  "AI & Automation",
-  "Agentic AI & Workflow Design",
-  "Prompt Engineering",
-  "Data Analysis & Decision Support",
-  "AI Governance, Risk & Cybersecurity",
+  "AI & Automation Practitioner",
+  "AI Agent Developer",
+  "Prompt Engineer",
+  "Data Analyst",
+  "Cybersecurity & GRC",
 ];
 
 export const IMAGES = {
@@ -39,9 +39,9 @@ export const MARQUEE_ITEMS = [
 
 export const PROFILE = {
   paragraphs: [
-    "I'm Richard Anthony Spencer Best, an AI and automation practitioner. I focus on practical uses of AI, automation and structured problem-solving. This portfolio brings together projects and initiatives across agentic AI, workflow design and responsible technology.",
-    "My interests and project work span agentic AI, prompt engineering, data analysis, cybersecurity and governance, risk & compliance (GRC). I pay particular attention to how systems are bounded, evaluated and kept accountable.",
-    "My approach is practical and people-centred: define the problem, make the workflow understandable, keep appropriate human oversight, and be clear about what a system can and cannot do.",
+    "I'm Richard Anthony Spencer Best, an AI and automation practitioner. I build and work with AI agents end to end — from prompt design through to deployed, monitored systems that do real work.",
+    "My practice spans five connected disciplines: agentic AI development, prompt engineering, data analysis, cybersecurity and governance, risk & compliance (GRC) thinking that keeps autonomous systems accountable.",
+    "The approach behind my work is simple: capable AI agents, paired with human oversight. Automation earns its place when people stay firmly in control.",
   ],
   pillars: [
     {
@@ -117,9 +117,9 @@ export const PROJECTS = [
     tag: "AI Agents · Human Oversight",
     accent: "#f59e0b",
     short:
-      "A people-first AI initiative exploring practical support for charities, NGOs, social enterprises, education and communities, with human oversight built into the approach.",
+      "An AI initiative for philanthropic thinkers — charities, NGOs, social enterprises, education and communities. Practical AI agents paired with human oversight, turning complexity into clarity.",
     detail:
-      "Agentic Angels brings together ideas for knowledge support, opportunity research, data quality and reporting, social enterprise support, and policy and safeguarding assistance. The guiding principles are safe AI use, human oversight, accessible learning and practical impact.",
+      "Agentic Angels pairs practical, people-first AI agents with human oversight. Its solutions span a knowledge assistant, opportunity research, data quality & reporting, social enterprise support, and a policy & safeguarding assistant — built on safe LLM use, simple learning and sustainable impact. The core is open source, with optional professional support for teams that need more.",
     featured: true,
     gallery: [
       { src: IMAGES.wordmark, label: "01 — Brand mark" },
@@ -133,9 +133,9 @@ export const PROJECTS = [
     tag: "Data Analysis",
     accent: "#2979ff",
     short:
-      "A business decision-support project focused on reviewing company data, identifying growth signals and presenting possible next steps.",
+      "A scanning tool that turns business data into growth decisions — surfacing the signals that matter and the actions that follow.",
     detail:
-      "DecisionIQ is conceived as a structured way to examine business performance data and help identify areas that may need attention.",
+      "DecisionIQ scans a business's own numbers and lays out where growth is coming from and where it is stalling — a decision-support scanner built on data analysis.",
     featured: false,
   },
   {
@@ -144,7 +144,7 @@ export const PROJECTS = [
     tag: "AI Agents · Governance",
     accent: "#00f0ff",
     short:
-      "An exploration of shared principles and foundations for agentic AI that developers, agents and governance teams can work from.",
+      "A shared foundation for agentic AI — common ground that agents and the people governing them can both work from.",
     detail:
       "Agentic Commons explores shared foundations for agentic AI: common ground that agents, developers and the people governing them can all build on.",
     featured: false,
@@ -155,9 +155,9 @@ export const PROJECTS = [
     tag: "AI Agents",
     accent: "#2979ff",
     short:
-      "An agent concept exploring how a buyer–seller conversation could adapt as requirements, context and constraints change.",
+      "An adaptive agent that models the buyer–seller conversation — adjusting its approach as terms, context and constraints change.",
     detail:
-      "The concept examines negotiation workflows, changing requirements and the need for clear boundaries and human review.",
+      "The Adaptive Buyer-Seller Agent models the buyer–seller conversation and adapts as terms, context and constraints change — negotiation-shaped automation with guardrails.",
     featured: false,
   },
   {
@@ -166,9 +166,9 @@ export const PROJECTS = [
     tag: "Data Analysis · Automation",
     accent: "#f59e0b",
     short:
-      "A pricing decision-support project for guesthouses, focused on helping operators think through rates and changing market conditions.",
+      "A pricing tool for guesthouses — a compass for rate decisions, pointing at the right price at the right time.",
     detail:
-      "Rate Compass explores how data and simple automation could support more consistent guesthouse pricing decisions.",
+      "Rate Compass is a pricing tool for guesthouses: a compass for rate decisions that points at the right price at the right time, built on data analysis and automation.",
     featured: false,
   },
 ];
