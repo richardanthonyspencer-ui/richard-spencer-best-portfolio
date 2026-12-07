@@ -12,7 +12,7 @@ export default function Projects() {
   return (
     <section id="projects" data-testid="projects-section" className="relative py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <SectionHead index="03" title="Projects" lead="Five working projects. Described only by what they are." />
+        <SectionHead index="03" title="Projects" lead="Selected projects and initiatives, with descriptions focused on scope and approach." />
 
         <Reveal>
           <article
@@ -47,7 +47,7 @@ export default function Projects() {
                   ))}
                 </div>
                 <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#64748b]" data-testid="project-agentic-angels-link-note">
-                  Public link not yet published — details on request
+                  Further project information available on request
                 </p>
               </div>
 

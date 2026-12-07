@@ -5,7 +5,7 @@ export default function Profile() {
   return (
     <section id="profile" data-testid="profile-section" className="relative py-24 lg:py-32">
       <div className="max-w-7xl mx-auto px-5 sm:px-8">
-        <SectionHead index="01" title="Profile" lead="A practitioner at the intersection of automation and accountability." />
+        <SectionHead index="01" title="Profile" lead="Practical problem-solving across AI, automation and responsible technology." />
 
         <div className="grid lg:grid-cols-12 gap-12 lg:gap-16">
           <div className="lg:col-span-7">
@@ -23,8 +23,7 @@ export default function Profile() {
             ))}
             <Reveal delay={0.2}>
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#00f0ff] pt-2" data-testid="profile-integrity-note">
-                — {OWNER} · This page states only confirmed work. No employers, clients, dates or
-                metrics are implied.
+                — {OWNER} · Project summaries describe scope and approach. Specific outcomes, client work and credentials are not claimed unless stated.
               </p>
             </Reveal>
           </div>
