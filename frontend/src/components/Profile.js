@@ -23,7 +23,8 @@ export default function Profile() {
             ))}
             <Reveal delay={0.2}>
               <p className="font-mono text-xs uppercase tracking-[0.2em] text-[#00f0ff] pt-2" data-testid="profile-integrity-note">
-                — {OWNER} · Project summaries describe scope and approach. Specific outcomes, client work and credentials are not claimed unless stated.
+                — {OWNER} · This page states only confirmed work. No employers, clients, dates or
+                metrics are implied.
               </p>
             </Reveal>
           </div>
