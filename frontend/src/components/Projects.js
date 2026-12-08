@@ -1,6 +1,6 @@
 import { useState } from "react";
 import { AnimatePresence, motion } from "framer-motion";
-import { PROJECTS } from "../data/content";
+import { PROJECTS, EMAIL } from "../data/content";
 import { Reveal, SectionHead } from "./Reveal";
 
 const featured = PROJECTS.find((p) => p.featured);
@@ -46,9 +46,9 @@ export default function Projects() {
                     </span>
                   ))}
                 </div>
-                <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#64748b]" data-testid="project-agentic-angels-link-note">
-                  Further project information available on request
-                </p>
+                <a href={`mailto:${EMAIL}?subject=${encodeURIComponent("Request a walkthrough: Agentic Angels")}`} data-testid="project-agentic-angels-contact" className="inline-flex w-fit items-center rounded-full border border-[#f59e0b]/40 px-5 py-2.5 font-mono text-[11px] uppercase tracking-[0.14em] text-[#f59e0b] hover:bg-[#f59e0b]/10 transition-colors">
+                  Request a project walkthrough ↗
+                </a>
               </div>
 
               <div className="relative p-6 sm:p-8 lg:p-10 flex flex-col justify-center bg-[#050a1e]/60 border-t lg:border-t-0 lg:border-l border-white/10">
@@ -125,7 +125,7 @@ export default function Projects() {
                     {p.tag}
                   </span>
                   <p className="font-mono text-[11px] uppercase tracking-[0.18em] text-[#64748b]">
-                    Public link not yet published — details on request
+                    <a href={`mailto:${EMAIL}?subject=${encodeURIComponent(`Request a walkthrough: ${p.name}`)}`} data-testid={`project-${p.id}-contact`} className="inline-flex items-center rounded-full border border-white/15 px-4 py-2 font-mono text-[10px] uppercase tracking-[0.12em] text-[#9fb0cd] hover:text-white hover:border-[#2979ff]/60 transition-colors">Request project details ↗</a>
                   </p>
                 </div>
               </article>
