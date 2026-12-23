@@ -117,6 +117,14 @@ export default function Hero() {
               Get in touch
               <ArrowUpRight className="w-4 h-4" />
             </button>
+            <a
+              data-testid="hero-cta-amos-university"
+              href="https://richardanthonyspencer-ui.github.io/amos-learning-hub/"
+              className="inline-flex items-center gap-2 rounded-full border border-[#00f0ff]/60 bg-[#00f0ff]/10 hover:bg-[#00f0ff]/20 text-[#00f0ff] hover:text-white font-semibold px-7 py-3.5 transition-all duration-300 hover:-translate-y-0.5"
+            >
+              Enter Agentic Angels University
+              <ArrowUpRight className="w-4 h-4" />
+            </a>
           </motion.div>
         </div>
 
