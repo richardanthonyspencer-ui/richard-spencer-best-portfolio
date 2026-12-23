@@ -56,6 +56,13 @@ export default function Nav() {
               {l.label}
             </button>
           ))}
+          <a
+            data-testid="navbar-amos-university-link"
+            href="https://richardanthonyspencer-ui.github.io/amos-learning-hub/"
+            className="font-mono text-[13px] uppercase tracking-[0.15em] text-[#00f0ff] hover:text-white transition-colors duration-300"
+          >
+            Agentic Angels University
+          </a>
           <button
             data-testid="navbar-cta-contact-btn"
             onClick={() => go("#contact")}
@@ -100,6 +107,14 @@ export default function Nav() {
                   {l.label}
                 </button>
               ))}
+              <a
+                data-testid="navbar-amos-university-link-mobile"
+                href="https://richardanthonyspencer-ui.github.io/amos-learning-hub/"
+                className="text-left font-display text-2xl font-bold text-[#00f0ff]"
+              >
+                <span className="font-mono text-xs text-[#2979ff] mr-3">+</span>
+                Agentic Angels University
+              </a>
             </div>
           </motion.nav>
         )}
